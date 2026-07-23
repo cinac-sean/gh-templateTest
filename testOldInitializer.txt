@@ -1,0 +1,12 @@
+import x
+import y
+import y
+
+update1() -> {
+	name: null
+	country: required
+	age: null
+	not cool	
+}
+
+hello world is needed

@@ -1,0 +1,12 @@
+{
+    "placeholders": {},
+    "components": {},
+    "files": {
+        "exclude": [],
+        "rename": {},
+        "executable": []
+    },
+    "filterSpecialComments": false,
+    "includeCommitHashesToVersionHeaders": true,
+    "requireInitializerTags": true
+}

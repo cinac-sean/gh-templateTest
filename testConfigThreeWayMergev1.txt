@@ -1,0 +1,19 @@
+import y
+
+update() {
+	"name": true
+	"age": 1,
+	"city": Linz
+}
+
+update2() {
+	"name": false
+	"age": 2,
+	"city": Vienna
+}
+make all changes
+git add
+
+import all y
+
+make no mistakes!
